@@ -1,4 +1,4 @@
-# NPA Downstream Outlook: predictive system
+# FUTURE SCOPE : predictive system
 
 Forecasts OMC market share, next-quarter leadership odds, underperformance risk, regional
 opportunity and what-if scenarios from NPA downstream returns.
